@@ -81,6 +81,10 @@ main {
   gap: 4px;
 }
 
+.notice-actions button {
+  cursor: pointer;
+}
+
 @media (max-width: 600px) {
   .hanging-notice {
     top: max(12px, env(safe-area-inset-top));
@@ -107,24 +111,7 @@ header {
 }
 
 .brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 32px;
-  padding: 0 9px;
-  border-radius: 4px;
-  background: var(--accent);
-  color: #0a0d12;
-  font-family: var(--mono);
-  font-weight: 800;
-  font-size: 13px;
-  letter-spacing: 0.06em;
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+  border-radius: 6px;
 }
 
 .brand-title {
@@ -132,11 +119,6 @@ header {
   font-weight: 650;
   letter-spacing: -0.01em;
   color: var(--text);
-}
-
-.brand-sub {
-  font-size: 12px;
-  color: var(--text-muted);
 }
 
 nav {
@@ -296,15 +278,14 @@ h2 {
   line-height: 1.25;
 }
 
-.card-en {
-  font-size: 11px;
-  color: var(--text-muted);
-  margin-top: 2px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 100%;
+.steam-market-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
+.steam-market-link svg { color: var(--text-sub); }
+.steam-market-link:hover, .steam-market-link:focus-visible { color: var(--accent); }
+.steam-market-link svg { width: 1em; height: 1em; }
 
 /* Main Terminal Container */
 .chartbox {
@@ -345,12 +326,6 @@ h2 {
   background: rgba(245, 158, 11, 0.12);
   color: #fbbf24;
   border-color: rgba(245, 158, 11, 0.28);
-}
-
-.marketname {
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--text-muted);
 }
 
 h1 {
@@ -597,12 +572,6 @@ h1 {
   background: transparent;
 }
 
-.legend button small {
-  font-size: 10.5px;
-  color: var(--text-muted);
-  font-weight: 400;
-}
-
 .legend i {
   display: inline-block;
   width: 12px;
@@ -614,13 +583,6 @@ h1 {
   height: 0;
   border-top: 2px dashed;
   background: transparent !important;
-}
-
-.axes {
-  display: flex;
-  gap: 16px;
-  font-size: 12px;
-  color: var(--text-muted);
 }
 
 /* SVG Plot & Crosshair Tooltip */
@@ -806,7 +768,6 @@ footer b {
   main {
     padding: 16px 14px 48px;
   }
-  .brand-sub,
   .picker-hint {
     display: none;
   }
