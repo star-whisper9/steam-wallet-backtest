@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "dreams",
+    "name": "梦魇武器箱",
+    "market": "Dreams & Nightmares Case",
+    "group": "regular"
+  },
+  {
+    "slug": "kilowatt",
+    "name": "千瓦武器箱",
+    "market": "Kilowatt Case",
+    "group": "regular"
+  },
+  {
+    "slug": "revolution",
+    "name": "变革武器箱",
+    "market": "Revolution Case",
+    "group": "regular"
+  },
+  {
+    "slug": "gallery",
+    "name": "画廊武器箱",
+    "market": "Gallery Case",
+    "group": "special"
+  },
+  {
+    "slug": "fracture",
+    "name": "裂空武器箱",
+    "market": "Fracture Case",
+    "group": "special"
+  },
+  {
+    "slug": "glove",
+    "name": "手套武器箱",
+    "market": "Glove Case",
+    "group": "special"
+  },
+  {
+    "slug": "recoil",
+    "name": "反冲武器箱",
+    "market": "Recoil Case",
+    "group": "special"
+  }
+]
