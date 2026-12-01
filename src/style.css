@@ -40,13 +40,56 @@ body {
   background-size: 32px 32px;
 }
 
+:root {
+  --content-width: 1200px;
+  --content-gutter: clamp(16px, 3.5vw, 48px);
+}
+
 main {
   margin: 0 auto;
-  max-width: 1200px;
-  padding: 24px clamp(16px, 3.5vw, 48px) 64px;
+  max-width: var(--content-width);
+  padding: 24px var(--content-gutter) 64px;
 }
 
 /* Top Header & Segmented Pool Switcher */
+.hanging-notice {
+  position: fixed;
+  z-index: 20;
+  top: max(16px, env(safe-area-inset-top));
+  right: calc(max(0px, (100% - var(--content-width)) / 2) + var(--content-gutter));
+  width: fit-content;
+  max-width: 32rem;
+  padding: 12px 16px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 8px 28px #0006;
+  color: var(--text-sub);
+  font-size: 14px;
+}
+
+.hanging-notice a {
+  margin-inline: 0.25em;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 600px) {
+  .hanging-notice {
+    top: max(12px, env(safe-area-inset-top));
+    inset-inline: 14px;
+    width: auto;
+    max-width: none;
+  }
+}
+
 header {
   display: flex;
   align-items: center;

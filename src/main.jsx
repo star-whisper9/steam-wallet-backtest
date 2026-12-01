@@ -27,6 +27,47 @@ const shortGroup = {
 
 const presetWindows = [14, 30, 60, 90];
 
+const noticeKey = "steamdt-case-tracker:hide-hanging-notice";
+
+function HangingNotice() {
+  const [visible, setVisible] = useState(() => {
+    try {
+      return localStorage.getItem(noticeKey) !== "1";
+    } catch (error) {
+      if (error.name !== "SecurityError") throw error;
+      return true;
+    }
+  });
+  const [saveFailed, setSaveFailed] = useState(false);
+
+  function dismissPermanently() {
+    try {
+      localStorage.setItem(noticeKey, "1");
+      setVisible(false);
+    } catch {
+      setSaveFailed(true);
+    }
+  }
+
+  if (!visible) return null;
+  return (
+    <aside className="hanging-notice" aria-label="实时挂刀行情提示">
+      <p>
+        本站仅供回顾历史走势，实时挂刀请到
+        <a href="https://www.steamdt.com/hanging" target="_blank" rel="noopener noreferrer">
+          SteamDT 挂刀榜
+        </a>
+        查看最新报价和成交量。
+      </p>
+      <div className="notice-actions">
+        <Button type="button" variant="ghost" size="sm" onClick={() => setVisible(false)}>关闭</Button>
+        <Button type="button" variant="ghost" size="sm" onClick={dismissPermanently}>不再提醒</Button>
+      </div>
+      {saveFailed && <p role="status">浏览器无法保存偏好，可点「关闭」收起提示。</p>}
+    </aside>
+  );
+}
+
 function Dashboard() {
   const params = useParams();
   const group = params.group;
@@ -432,6 +473,7 @@ function Graph({ item, days, visible, onCoverage, onToggleSeries }) {
 function App() {
   return (
     <MotionConfig reducedMotion="user">
+      <HangingNotice />
       <HashRouter>
         <Routes>
           <Route path="/" element={<Dashboard />} />
