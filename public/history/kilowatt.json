@@ -1,4 +1,4 @@
-{"asOf":"2026-12-03","rows":[
+{"asOf":"2026-12-04","rows":[
 {"date":"2026-06-21","STEAM":1.84,"YOUPIN":1.19,"BUFF":1.19,"net":1.4260869565217391,"saleDate":"2026-06-28","discount":8.34451219512195},
 {"date":"2026-06-22","STEAM":1.84,"YOUPIN":1.17,"BUFF":1.2,"net":1.4260869565217391,"saleDate":"2026-06-29","discount":8.204268292682926},
 {"date":"2026-06-23","STEAM":1.77,"YOUPIN":1.16,"BUFF":1.19,"net":1.4260869565217391,"saleDate":"2026-06-30","discount":8.134146341463415},
@@ -158,11 +158,12 @@
 {"date":"2026-11-24","STEAM":0.6,"YOUPIN":0.32,"BUFF":0.35,"net":0.5217391304347826,"saleDate":"2026-12-01","discount":6.133333333333334},
 {"date":"2026-11-25","STEAM":0.6,"YOUPIN":0.34,"BUFF":0.34,"net":0.46086956521739136,"saleDate":"2026-12-02","discount":7.377358490566038},
 {"date":"2026-11-26","STEAM":0.53,"YOUPIN":0.39,"BUFF":0.32,"net":0.5217391304347826,"saleDate":"2026-12-03","discount":7.4750000000000005},
-{"date":"2026-11-27","STEAM":0.6,"YOUPIN":0.38,"BUFF":0.32,"net":null,"saleDate":null,"discount":null},
+{"date":"2026-11-27","STEAM":0.6,"YOUPIN":0.38,"BUFF":0.32,"net":0.5217391304347826,"saleDate":"2026-12-04","discount":7.283333333333333},
 {"date":"2026-11-28","STEAM":0.6,"YOUPIN":0.33,"BUFF":0.33,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-11-29","STEAM":0.6,"YOUPIN":0.35,"BUFF":0.34,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-11-30","STEAM":0.59,"YOUPIN":0.33,"BUFF":0.34,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-01","STEAM":0.6,"YOUPIN":0.37,"BUFF":0.33,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-02","STEAM":0.53,"YOUPIN":0.34,"BUFF":0.34,"net":null,"saleDate":null,"discount":null},
-{"date":"2026-12-03","STEAM":0.6,"YOUPIN":0.35,"BUFF":0.33,"net":null,"saleDate":null,"discount":null}
+{"date":"2026-12-03","STEAM":0.6,"YOUPIN":0.35,"BUFF":0.33,"net":null,"saleDate":null,"discount":null},
+{"date":"2026-12-04","STEAM":0.6,"YOUPIN":0.35,"BUFF":0.33,"net":null,"saleDate":null,"discount":null}
 ]}
