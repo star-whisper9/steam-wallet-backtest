@@ -1,4 +1,4 @@
-{"asOf":"2026-12-20","rows":[
+{"asOf":"2026-12-21","rows":[
 {"date":"2026-06-21","STEAM":9.63,"YOUPIN":5.81,"BUFF":6.05,"net":7.6000000000000005,"saleDate":"2026-06-28","discount":7.644736842105262},
 {"date":"2026-06-22","STEAM":9.5,"YOUPIN":5.88,"BUFF":5.98,"net":7.660869565217392,"saleDate":"2026-06-29","discount":7.675368898978433},
 {"date":"2026-06-23","STEAM":9.09,"YOUPIN":5.88,"BUFF":5.94,"net":7.660869565217392,"saleDate":"2026-06-30","discount":7.675368898978433},
@@ -174,12 +174,13 @@
 {"date":"2026-12-10","STEAM":3.54,"YOUPIN":2.64,"BUFF":2.8,"net":3.3217391304347825,"saleDate":"2026-12-17","discount":7.947643979057593},
 {"date":"2026-12-11","STEAM":3.61,"YOUPIN":2.67,"BUFF":2.75,"net":3.3217391304347825,"saleDate":"2026-12-18","discount":8.037958115183246},
 {"date":"2026-12-12","STEAM":3.68,"YOUPIN":2.71,"BUFF":2.71,"net":3.4956521739130433,"saleDate":"2026-12-19","discount":7.752487562189056},
-{"date":"2026-12-13","STEAM":3.81,"YOUPIN":2.69,"BUFF":2.68,"net":3.6695652173913045,"saleDate":"2026-12-20","discount":7.330568720379146},
-{"date":"2026-12-14","STEAM":3.67,"YOUPIN":2.71,"BUFF":2.69,"net":null,"saleDate":null,"discount":null},
+{"date":"2026-12-13","STEAM":3.81,"YOUPIN":2.69,"BUFF":2.68,"net":3.556521739130435,"saleDate":"2026-12-20","discount":7.563569682151588},
+{"date":"2026-12-14","STEAM":3.67,"YOUPIN":2.71,"BUFF":2.69,"net":3.7913043478260877,"saleDate":"2026-12-21","discount":7.147935779816513},
 {"date":"2026-12-15","STEAM":3.81,"YOUPIN":2.7,"BUFF":2.68,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-16","STEAM":3.68,"YOUPIN":2.74,"BUFF":2.77,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-17","STEAM":3.82,"YOUPIN":2.86,"BUFF":2.98,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-18","STEAM":3.82,"YOUPIN":2.83,"BUFF":2.9,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-19","STEAM":4.02,"YOUPIN":3.02,"BUFF":3.15,"net":null,"saleDate":null,"discount":null},
-{"date":"2026-12-20","STEAM":4.22,"YOUPIN":3.32,"BUFF":3.28,"net":null,"saleDate":null,"discount":null}
+{"date":"2026-12-20","STEAM":4.09,"YOUPIN":3.28,"BUFF":3.16,"net":null,"saleDate":null,"discount":null},
+{"date":"2026-12-21","STEAM":4.36,"YOUPIN":3.19,"BUFF":3.21,"net":null,"saleDate":null,"discount":null}
 ]}
