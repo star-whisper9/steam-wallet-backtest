@@ -1,4 +1,4 @@
-{"asOf":"2026-12-25","rows":[
+{"asOf":"2026-12-26","rows":[
 {"date":"2026-06-21","STEAM":141.88,"YOUPIN":106.88,"BUFF":108,"net":124.14782608695654,"saleDate":"2026-06-28","discount":8.609091545842963},
 {"date":"2026-06-22","STEAM":153.84,"YOUPIN":119.9,"BUFF":116.49,"net":125.40000000000002,"saleDate":"2026-06-29","discount":9.561403508771928},
 {"date":"2026-06-23","STEAM":157.19,"YOUPIN":119.3,"BUFF":118,"net":123.20000000000002,"saleDate":"2026-06-30","discount":9.683441558441556},
@@ -180,11 +180,12 @@
 {"date":"2026-12-16","STEAM":69.42,"YOUPIN":49.65,"BUFF":49.9,"net":58.24347826086957,"saleDate":"2026-12-23","discount":8.5245595700209},
 {"date":"2026-12-17","STEAM":66.04,"YOUPIN":48.79,"BUFF":51.98,"net":63.95652173913044,"saleDate":"2026-12-24","discount":7.628619986403806},
 {"date":"2026-12-18","STEAM":61.35,"YOUPIN":50,"BUFF":50.29,"net":70.72173913043478,"saleDate":"2026-12-25","discount":7.069961883683757},
-{"date":"2026-12-19","STEAM":61.39,"YOUPIN":53,"BUFF":54.34,"net":null,"saleDate":null,"discount":null},
+{"date":"2026-12-19","STEAM":61.39,"YOUPIN":53,"BUFF":54.34,"net":67.11304347826088,"saleDate":"2026-12-26","discount":7.897123607152111},
 {"date":"2026-12-20","STEAM":64.44,"YOUPIN":50.25,"BUFF":51.54,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-21","STEAM":63.99,"YOUPIN":53.25,"BUFF":52.6,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-22","STEAM":61.54,"YOUPIN":51.39,"BUFF":53,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-23","STEAM":66.98,"YOUPIN":56.7,"BUFF":57.5,"net":null,"saleDate":null,"discount":null},
 {"date":"2026-12-24","STEAM":73.55,"YOUPIN":67.99,"BUFF":64.53,"net":null,"saleDate":null,"discount":null},
-{"date":"2026-12-25","STEAM":81.33,"YOUPIN":69,"BUFF":72.69,"net":null,"saleDate":null,"discount":null}
+{"date":"2026-12-25","STEAM":81.33,"YOUPIN":67.29,"BUFF":68.8,"net":null,"saleDate":null,"discount":null},
+{"date":"2026-12-26","STEAM":77.18,"YOUPIN":70.7,"BUFF":68,"net":null,"saleDate":null,"discount":null}
 ]}
